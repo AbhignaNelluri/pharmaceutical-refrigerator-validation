@@ -123,8 +123,8 @@ The analysis will include:
 ## Project Progress
 
 - [x] GitHub Repository Creation
-- [ ] User Requirements Specification
-- [ ] Risk Assessment
+- [x] User Requirements Specification (Draft)
+- [x] Risk Assessment (Draft)
 - [ ] Design Qualification
 - [ ] Installation Qualification
 - [ ] Operational Qualification
