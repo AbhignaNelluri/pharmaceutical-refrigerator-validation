@@ -125,7 +125,7 @@ The analysis will include:
 - [x] GitHub Repository Creation
 - [x] User Requirements Specification (Draft)
 - [x] Risk Assessment (Draft)
-- [ ] Design Qualification
+- [x] Design Qualification (Draft)
 - [ ] Installation Qualification
 - [ ] Operational Qualification
 - [ ] Performance Qualification
