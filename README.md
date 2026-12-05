@@ -126,7 +126,7 @@ The analysis will include:
 - [x] User Requirements Specification (Draft)
 - [x] Risk Assessment (Draft)
 - [x] Design Qualification (Draft)
-- [ ] Installation Qualification
+- [x] Installation Qualification (Draft)
 - [ ] Operational Qualification
 - [ ] Performance Qualification
 - [ ] Temperature Mapping
