@@ -127,7 +127,7 @@ The analysis will include:
 - [x] Risk Assessment (Draft)
 - [x] Design Qualification (Draft)
 - [x] Installation Qualification (Draft)
-- [ ] Operational Qualification
+- [x] Operational Qualification (Draft)
 - [ ] Performance Qualification
 - [ ] Temperature Mapping
 - [ ] Data Analysis
