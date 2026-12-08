@@ -1,0 +1,6 @@
+Study,Total_Readings,Minimum_C,Maximum_C,Average_C,Hot_Spot,Hot_Spot_Location,Cold_Spot,Cold_Spot_Location,Excursion_Readings,Range_Check
+OQ-Empty-Mapping.csv,12960,3.81,6.08,4.94,DL-01,Upper front left,DL-08,Lower rear left,0,Within range
+PQ-Minimum-Load.csv,38880,3.76,8.79,5.03,DL-01,Upper front left,DL-08,Lower rear left,54,Excursions detected
+PQ-Maximum-Load.csv,38880,3.96,8.89,5.13,DL-01,Upper front left,DL-08,Lower rear left,62,Excursions detected
+Door-Opening-Study.csv,549,3.92,8.18,5.27,DL-01,Upper front left,DL-08,Lower rear left,2,Excursions detected
+Power-Failure-Study.csv,1080,3.95,9.39,5.85,DL-01,Upper front left,DL-08,Lower rear left,116,Excursions detected
