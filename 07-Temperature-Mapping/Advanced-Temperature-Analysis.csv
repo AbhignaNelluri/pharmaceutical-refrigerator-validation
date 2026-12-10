@@ -1,0 +1,6 @@
+Study,Total_Readings,Out_of_Range_Readings,Compliance_Percentage,Excursion_Duration_Min,Longest_Excursion_Min,Recovery_Time_Min,Range_Assessment
+OQ-Empty-Mapping.csv,12960,0,100.0,0,0,N/A,Within range
+PQ-Minimum-Load.csv,38880,54,99.86,18,2,N/A,Excursion - Review required
+PQ-Maximum-Load.csv,38880,62,99.84,19,3,N/A,Excursion - Review required
+Door-Opening-Study.csv,549,2,99.64,1,1,0.0,Excursion - Review required
+Power-Failure-Study.csv,1080,116,89.26,17,17,4.0,Excursion - Review required
