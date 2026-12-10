@@ -130,7 +130,7 @@ The analysis will include:
 - [x] Operational Qualification (Draft)
 - [x] Performance Qualification (Draft)
 - [x] Temperature Mapping
-- [ ] Data Analysis
+- [x] Data Analysis
 - [ ] Deviation and CAPA
 - [ ] Validation Summary Report
 
