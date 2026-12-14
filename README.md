@@ -131,7 +131,7 @@ The analysis will include:
 - [x] Performance Qualification (Draft)
 - [x] Temperature Mapping
 - [x] Data Analysis
-- [ ] Deviation and CAPA
+- [x] Deviation and CAPA
 - [ ] Validation Summary Report
 
 ## Disclaimer
