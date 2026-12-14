@@ -132,6 +132,7 @@ The analysis will include:
 - [x] Temperature Mapping
 - [x] Data Analysis
 - [x] Deviation and CAPA
+- [ ] Requirements Traceability Matrix 
 - [ ] Validation Summary Report
 
 ## Disclaimer
